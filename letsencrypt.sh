@@ -48,7 +48,7 @@ Your certificate will be automatically renewed"
   # Do it
   #
   ./pre-hook.sh
-  certbot certonly -n --apache --hsts --agree-tos --key-type ecdsa -m $EMAIL_ -d $DOMAIN_ && {
+  certbot certonly -n --apache --hsts --agree-tos --key-type ecdsa --elliptic-curve=secp384r1 -m $EMAIL_ -d $DOMAIN_ && {
     ./post-hook.sh
   
     DOMAIN_LOWERCASE="${DOMAIN_,,}"

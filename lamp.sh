@@ -79,7 +79,7 @@ H2PushPriority  application/javascript  interleaved
 # SSL/TLS Configuration
 SSLProtocol -all +TLSv1.3 +TLSv1.2
 SSLCipherSuite EECDH+AESGCM:EDH+AESGCM
-SSLOpenSSLConfCmd Curves X25519:secp384r1:prime256v1
+SSLOpenSSLConfCmd Groups X25519MLKEM768:X25519:P-256:P-384
 SSLOpenSSLConfCmd DHParameters "/etc/ssl/certs/dhparam.pem"
 SSLHonorCipherOrder     off
 SSLCompression          off

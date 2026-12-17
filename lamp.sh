@@ -81,7 +81,7 @@ SSLProtocol -all +TLSv1.3 +TLSv1.2
 SSLCipherSuite EECDH+AESGCM:EDH+AESGCM
 SSLOpenSSLConfCmd Groups X25519MLKEM768:X25519:P-384
 SSLOpenSSLConfCmd DHParameters "/etc/ssl/certs/dhparam.pem"
-SSLHonorCipherOrder     off
+SSLHonorCipherOrder     on
 SSLCompression          off
 SSLSessionTickets       off
 
